@@ -1,10 +1,11 @@
 <h1 align="center">Hi 👋, I'm Mobashshir Zainuddin</h1>
-<h3 align="center">Full-Stack Developer | ML & AI Enthusiast | 3rd year UG student @ IIT Kharagpur</h3>
+<h3 align="center">Full-Stack Developer | ML & AI Enthusiast | 4th year UG student @ IIT Kharagpur</h3>
 
 ---
 
 ## 🚀 About Me:
-- 🎓 3rd year Integrated Dual Degree student, IIT Kharagpur
+- 🎓 4th year Integrated Dual Degree student, IIT Kharagpur
+- Persuing Micro Specialization in Artificial Intelligence and Applications
 - **Core Areas:** Full-Stack Development, Machine Learning, Deep Learning, NLP, Generative AI, Data Structures & Algorithms, Competitive Programming.
 - Interested in **Web Developer, Data Analyst, and ML Engineer role**
 - 🔗 Portfolio website: https://mobashshir.netlify.app/
@@ -36,7 +37,7 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mobashshir-ubn-zainuddin&theme=radical&hide_border=true&cache_seconds=60" width="60%" />
+  <img src="https://streak-stats.demolab.com?user=mobashshir-ubn-zainuddin&theme=radical&hide_border=true&cache_seconds=5" width="60%" />
 </p>
 
 ---

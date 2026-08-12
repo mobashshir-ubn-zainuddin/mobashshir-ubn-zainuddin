@@ -4,7 +4,7 @@
 ---
 
 ## 🚀 About Me:
-- 🎓 4th year Integrated Dual Degree student, IIT Kharagpur
+- 🎓 4th year Dual Degree student, IIT Kharagpur
 - Persuing Micro Specialization in Artificial Intelligence and Applications
 - **Core Areas:** Full-Stack Development, Machine Learning, Deep Learning, NLP, Generative AI, Data Structures & Algorithms, Competitive Programming.
 - Interested in **Web Developer, Data Analyst, and ML Engineer role**

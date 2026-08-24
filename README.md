@@ -47,7 +47,7 @@
 - Built a centralized, secure platform to manage cab bookings, trip scheduling, seat allocation, and payment tracking, streamlining transportation operations and improving booking reliability.
 - Integrated **Razorpay** for secure online payments with webhook-based payment verification, while implementing backend security using **Helmet, IP-based rate limiting, authentication controls, and request validation** to mitigate API abuse and unauthorized access.
 - Deployed on **Vercel (frontend)** & **Render (backend)**
-🔗 **Website Link:** https://iitkgpcabs.ac.in
+🔗 **Website Link:** https://kuchlachati.iitkgpcabs.ac.in
 
 ### 🔹 MineOps Monitoring Suite (MERN)
 - Built a centralized, secure dashboard to monitor pumps, sumps, and haul roads consitions, eliminating fragmented tracking and reducing operational risk from flooding, equipment failure, and delayed response. 
